@@ -1,0 +1,15 @@
+src/
+├── core/
+│   ├── components/
+│   │   └── CommunityCard.tsx
+│   ├── layout/
+│   │   └── AppShell.tsx
+│   ├── pages/
+│   │   ├── CommunitiesPage.tsx
+│   │   ├── CommunityPage.tsx
+│   │   └── NotFoundPage.tsx
+│   └── modules.tsx
+├── modules/
+│   └── .gitkeep
+├── App.tsx
+└── main.tsx
